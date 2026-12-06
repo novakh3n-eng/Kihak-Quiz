@@ -60,8 +60,8 @@ pre{white-space:pre-wrap;background:#050a45;padding:10px;border-radius:8px;font-
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 /* ===== ضعي هنا بيانات Supabase (Project Settings > API) ===== */
-const SUPABASE_URL="PASTE_PROJECT_URL";
-const SUPABASE_KEY="PASTE_ANON_PUBLIC_KEY";
+const SUPABASE_URL="https://rpibpicouzpyvddvarlz.supabase.co";
+const SUPABASE_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJwaWJwaWNvdXpweXZkZHZhcmx6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1Nzg2MjMsImV4cCI6MjExMjE1NDYyM30.EDYY7qwYbUHSZ-D7Cukt90ty4lBImORzDxb4dcLclW8";
 /* ============================================================ */
 const sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=id=>document.getElementById(id),sh=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
